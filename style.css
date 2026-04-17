@@ -1,0 +1,146 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #92d3f7 0%, #b2e0f7 100%);
+  color: #222;
+  line-height: 1.6;
+  min-height: 100vh;
+}
+
+.app {
+  max-width: 700px;
+  margin: 40px auto;
+  padding: 32px 24px 32px 24px;
+  background: rgba(255, 255, 255, 0.97);
+  border-radius: 16px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.18);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+#next-btn {
+  display: none;
+  padding: 14px 0;
+  background: #fff;
+  color: #e60026;
+  border: 2px solid #3a5aff;
+  border-radius: 8px;
+  cursor: pointer;
+  transition:
+    background 0.3s,
+    color 0.3s,
+    border 0.3s;
+  font-size: 1.5rem;
+  margin: 32px auto 0;
+  width: 70%;
+  font-weight: 600;
+  letter-spacing: 1px;
+  box-shadow: 0 2px 8px rgba(58, 90, 255, 0.08);
+}
+
+#next-btn:hover {
+  background: #3a5aff;
+  color: #fff;
+  border: 2px solid #222;
+}
+
+.app h1 {
+  margin-bottom: 28px;
+  color: #111;
+  font-size: 3rem;
+  text-align: center;
+  border-bottom: #222 2px solid;
+  font-weight: 800;
+  letter-spacing: 2px;
+  padding-bottom: 8px;
+  width: 100%;
+}
+
+.quiz-container {
+  margin-top: 24px;
+}
+
+#question {
+  font-size: 1.6rem;
+  margin-bottom: 28px;
+  color: #222;
+  font-weight: 500;
+  min-height: 48px;
+}
+
+#options {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  align-items: center;
+  margin-bottom: 12px;
+  width: 100%;
+}
+
+.option-btn {
+  padding: 14px 32px;
+  background: #fff;
+  color: #222;
+  border: 2px solid #222;
+  border-radius: 8px;
+  cursor: pointer;
+  transition:
+    background 0.2s,
+    color 0.2s,
+    border 0.2s,
+    box-shadow 0.2s;
+  font-size: 1.2rem;
+  font-weight: 500;
+  min-width: 120px;
+  margin-bottom: 0;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.06);
+}
+
+.option-btn:hover:not(:disabled) {
+  background: #3a5aff;
+  color: #fff;
+  border: 2px solid #3a5aff;
+  box-shadow: 0 2px 8px rgba(58, 90, 255, 0.12);
+}
+
+.option-btn:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+@media (max-width: 600px) {
+  .app {
+    max-width: 98vw;
+    padding: 10px 2vw 24px 2vw;
+  }
+  .app h1 {
+    font-size: 2rem;
+    padding-bottom: 4px;
+  }
+  #question {
+    font-size: 1.1rem;
+    min-height: 32px;
+  }
+  #options {
+    gap: 8px;
+    align-items: stretch;
+  }
+  .option-btn {
+    padding: 10px 8px;
+    font-size: 1rem;
+    min-width: 80px;
+    width: 100%;
+    box-sizing: border-box;
+  }
+  #next-btn {
+    font-size: 1rem;
+    padding: 10px 0;
+    width: 100%;
+  }
+}
